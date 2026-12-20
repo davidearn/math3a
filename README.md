@@ -1,14 +1,21 @@
 # math3a
 Mathematics 3A03 at McMaster University
 
-### winter 2026 course
+### winter 2027 course
 
 ----
 
 - **Instructor:** [David Earn](http://davidearn.mcmaster.ca)
-- **Lecture times:** Tuesday, Thursday and Friday @ 2:30pm
-<!-- - **Lecture location:** [Hamilton Hall 109](https://library.mcmaster.ca/cct/class-dir/hh-109) -->
-- [Course syllabus, winter 2026](https://mcmaster.simplesyllabusca.com/en-US/doc/5j3532pil/Winter-2026-MATH-3A03-C01-EARN)
+- **Lecture times:** Monday and Thursday @ 3:30pm, Tuesday @ 4:30pm
+- **Tutorial time:** Wednesday @ 8:30am
+- **First lecture:** Monday 4 January 2027
+- The winter 2027 course syllabus will be linked here when available.
+
+### Information from previous years
+
+#### Winter 2026
+
+[Course syllabus, winter 2026](https://mcmaster.simplesyllabusca.com/en-US/doc/5j3532pil/Winter-2026-MATH-3A03-C01-EARN)
 
 [Lectures](lectures/LectureSchedule.md)
 
@@ -24,6 +31,6 @@ Mathematics 3A03 at McMaster University
 
 [Polls](polls/polls.md)
 
-### Information from previous years
+#### Winter 2025
 
 [2025 Lectures](lectures/2025/LectureSchedule2025.md)
