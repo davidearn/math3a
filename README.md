@@ -9,7 +9,7 @@ Mathematics 3A03 at McMaster University
 - **Lecture times:** Monday and Thursday @ 3:30pm, Tuesday @ 4:30pm
 - **Tutorial time:** Wednesday @ 8:30am
 - **First lecture:** Monday 4 January 2027
-- The winter 2027 course syllabus will be linked here when available.
+- [Course syllabus, winter 2027](https://mcmaster.simplesyllabusca.com/en-US/doc/orbnnh7hm/Winter-2027-MATH-3A03-C01-EARN-Real-Analysis-I?mode=view)
 
 ### Information from previous years
 
