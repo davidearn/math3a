@@ -13,6 +13,5 @@ Mathematics 3A03 at McMaster University
 
 ### Information from previous years
 
-#### - [Winter 2026](winter-2026.md)<a id="winter-2026"></a>
-
-#### - [Winter 2025](winter-2025.md)<a id="winter-2025"></a>
+- [Winter 2026](winter-2026.md)<a id="winter-2026"></a>
+- [Winter 2025](winter-2025.md)<a id="winter-2025"></a>
