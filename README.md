@@ -13,24 +13,6 @@ Mathematics 3A03 at McMaster University
 
 ### Information from previous years
 
-#### Winter 2026
+#### - [Winter 2026](winter-2026.md)<a id="winter-2026"></a>
 
-[Course syllabus, winter 2026](https://mcmaster.simplesyllabusca.com/en-US/doc/5j3532pil/Winter-2026-MATH-3A03-C01-EARN)
-
-[Lectures](lectures/LectureSchedule.md)
-
-[Tutorials](tutorials/tutorials.md)
-
-[Handouts](handouts/handouts.md)
-
-[Assignments](assignments/assignments.md)
-
-[Tests](tests/tests.md)
-
-[Final Exam](final/final.md)
-
-[Polls](polls/polls.md)
-
-#### Winter 2025
-
-[2025 Lectures](lectures/2025/LectureSchedule2025.md)
+#### - [Winter 2025](winter-2025.md)<a id="winter-2025"></a>
