@@ -4,6 +4,9 @@
 
 There will be **two handwritten term tests**, with one evening sitting planned for each.
 
+Each test is designed to take **90 minutes**. As part of our Universal Design
+approach, every student may use **three full hours** to write each test.
+
 ## Tentative schedule
 
 **Both dates and start times are tentative.**
@@ -44,7 +47,7 @@ final grade. Your final exam mark replaces any lower test mark.
 
 ## Tests from previous years
 
-Choose a test by topic and try it in the time shown before looking at the solutions.
+Choose a test by topic and try it before looking at the solutions.
 
 <style>
   #past-tests { overflow-x: auto; container-type: inline-size; margin-bottom: 1.25rem; }
