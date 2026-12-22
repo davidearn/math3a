@@ -13,6 +13,7 @@ Mathematics 3A03 at McMaster University
 - [Lectures](lectures/)
 - [Assignments](assignments/)
 - [Polls](polls/)
+- [Tests](tests/)
 
 ### Information from previous years
 
