@@ -12,6 +12,7 @@ Mathematics 3A03 at McMaster University
 - [Course syllabus, winter 2027](https://mcmaster.simplesyllabusca.com/en-US/doc/orbnnh7hm/Winter-2027-MATH-3A03-C01-EARN-Real-Analysis-I?mode=view)
 - [Lectures](lectures/)
 - [Assignments](assignments/)
+- [Polls](polls/)
 
 ### Information from previous years
 
